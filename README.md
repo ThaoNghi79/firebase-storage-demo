@@ -3,6 +3,8 @@
 Demo cho seminar **Service-Oriented Architecture**: Firebase Storage (File storage, Download URLs, Security Rules).
 
 - Thành viên: Thảo Nghi (524H0019), Như Quỳnh (524H0027)
+- Slide: [SOA.26-8_Seminar_FirebaseStorage_Slides.pdf](SOA.26-8_Seminar_FirebaseStorage_Slides.pdf)
+- Video thuyết trình: [Google Drive](https://drive.google.com/drive/folders/13l5lPsfEUWJFtkRz-hh3dponaa-85qF9?usp=drive_link)
 
 Demo chạy hoàn toàn trên máy bằng **Firebase Local Emulator Suite** (Auth + Storage).
 
@@ -61,6 +63,7 @@ Có 2 cách chạy thử:
 ├── main.py            # Backend FastAPI: PUT /files, GET /files/{filename}, GET /files/{filename}/url
 ├── requirements.txt   # Thư viện Python cho backend
 ├── demo.html          # Trang web demo dùng Firebase SDK
+├── SOA.26-8_Seminar_FirebaseStorage_Slides.pdf   # Slide thuyết trình
 └── README.md
 ```
 
