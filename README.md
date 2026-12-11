@@ -69,7 +69,7 @@ Có 2 cách chạy thử:
 
 Tải code về máy bằng một trong hai cách:
 - Bấm nút **Code → Download ZIP** trên GitHub rồi giải nén, hoặc
-- Dùng Git: `git clone <link-repo-này>`
+- Dùng Git: `git clone https://github.com/ThaoNghi79/firebase-storage-demo.git`
 
 ---
 
