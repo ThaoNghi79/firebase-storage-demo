@@ -257,7 +257,6 @@
     const ref = storage.ref("files/" + name);
     try {
       const url = await ref.getDownloadURL();
-      // Tải file thật về máy (không mở tab mới): lấy dữ liệu rồi lưu bằng tên gốc
       const res = await fetch(url);
       if (!res.ok) throw new Error("HTTP " + res.status);
       const blob = await res.blob();
